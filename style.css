@@ -114,3 +114,28 @@ a[href="#design"] {
     transform: translate(-20px, -50px);
   }
 }
+
+/* Shake animation on the Developement link */
+
+.shake {  
+  animation-name: shake;
+  animation-duration: 0.5s;
+}
+
+@keyframes shake {
+  0% {
+    transform: rotate(0deg);
+  }
+    25% {
+    transform: rotate(10deg);
+  }
+  50% {
+    transform: rotate(0deg);
+  }
+    75% {
+    transform: rotate(10deg);
+  }
+  100% {
+    transform: rotate(0deg);
+  }
+}

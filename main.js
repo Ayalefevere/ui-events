@@ -40,6 +40,15 @@ translateLink.addEventListener('click', function (){
   translateLink.classList.toggle('translate')
 })
 
+// Stap 1: selecteer het and linkje
+const shakeLink = document.querySelector('a[href="#development"]')
+
+// Stap 2: voeg de (click) event listener toe aan de link, met een callback functie
+shakeLink.addEventListener('dblclick', function (){
+  // Stap 3: toggle een class op het element (zodra er dus op een link wordt geklikt)
+  shakeLink.classList.toggle('shake')
+})
+
 
 
 // Ga zelf verder met de overige elementen, aan de hand van de instructies
