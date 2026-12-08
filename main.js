@@ -22,6 +22,20 @@ designLink.addEventListener('animationend', jumpHandler)
 
 
 
+// Stap 1: selecteer het Frontend linkje, en sla deze op in een variabele
+const scaleLink = document.querySelector('a[href="#frontend"]')
+
+// Stap 2: voeg de (click) event listener toe aan de link, met een callback functie
+scaleLink.addEventListener('click', function (){
+  // Stap 3: toggle een class op het element (zodra er dus op een link wordt geklikt)
+  scaleLink.classList.toggle('scale')
+})
+
+
+
+
+
+
 // Ga zelf verder met de overige elementen, aan de hand van de instructies
 // Maak bijvoorbeeld een scale animatie als je op de Frontend link klikt
 

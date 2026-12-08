@@ -84,3 +84,19 @@ a[href="#design"] {
 
 
 /* Hieronder komen jouw animaties en stijlen */
+
+/* Scale animation on the Frontend link */
+.scale {  
+  animation-name: scale;
+  animation-duration: 1s;
+}
+
+@keyframes scale {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(2);
+  }
+}
+
