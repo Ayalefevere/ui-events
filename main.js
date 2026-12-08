@@ -20,9 +20,9 @@ function jumpHandler() {
 designLink.addEventListener('animationend', jumpHandler)
 
 
+// Scale animation on the Frontend link 
 
-
-// Stap 1: selecteer het Frontend linkje
+// Stap 1: selecteer het linkje
 const scaleLink = document.querySelector('a[href="#frontend"]')
 
 // Stap 2: voeg de (click) event listener toe aan de link, met een callback functie
@@ -31,7 +31,10 @@ scaleLink.addEventListener('click', function (){
   scaleLink.classList.toggle('scale')
 })
 
-// Stap 1: selecteer het and linkje
+
+// Translate animation on the &and link 
+
+// Stap 1: selecteer het linkje
 const translateLink = document.querySelector('a[href="#and"]')
 
 // Stap 2: voeg de (click) event listener toe aan de link, met een callback functie
@@ -40,10 +43,13 @@ translateLink.addEventListener('click', function (){
   translateLink.classList.toggle('translate')
 })
 
-// Stap 1: selecteer het and linkje
+
+// Shake animation on the Developement link 
+
+// Stap 1: selecteer het linkje
 const shakeLink = document.querySelector('a[href="#development"]')
 
-// Stap 2: voeg de (click) event listener toe aan de link, met een callback functie
+// Stap 2: voeg de (double click) event listener toe aan de link, met een callback functie
 shakeLink.addEventListener('dblclick', function (){
   // Stap 3: toggle een class op het element (zodra er dus op een link wordt geklikt)
   shakeLink.classList.toggle('shake')
