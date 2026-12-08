@@ -32,15 +32,6 @@ scaleLink.addEventListener('click', function (){
 })
 
 
-// Stap 1: selecteer het &and linkje
-const translateLink = document.querySelector('a[href="#and"]')
-
-// Stap 2: voeg de (click) event listener toe aan de link, met een callback functie
-translateLink.addEventListener('click', function (){
-  // Stap 3: toggle een class op het element (zodra er dus op een link wordt geklikt)
-  translateLink.classList.add('translate')
-})
-
 
 
 
