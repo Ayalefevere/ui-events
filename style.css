@@ -139,3 +139,23 @@ a[href="#design"] {
     transform: rotate(0deg);
   }
 }
+
+/* Color change animation on the Sprint 5 link */
+
+.colorchange {  
+  animation-name: colorchange;
+  animation-duration: 2s;
+}
+
+@keyframes colorchange {
+  0% {
+    color: var(--highlight-primary);
+    background-color: transparent;
+    border: var(--line) solid var(--highlight-primary); 
+  }
+  100% {
+    color: var(--primary);
+    background-color: var(--highlight-secondary);
+    border: var(--line) solid var(--highlight-secondary); 
+  }
+}

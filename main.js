@@ -50,6 +50,18 @@ shakeLink.addEventListener('dblclick', function (){
 })
 
 
+// Color change animation on the Sprint 5 link 
+
+// Stap 1: selecteer het linkje
+const colorLink = document.querySelector('a[href="#sprint-5"]')
+
+// Stap 2: voeg de (click) event listener toe aan de link, met een callback functie
+colorLink.addEventListener('focus', function (){
+  // Stap 3: toggle een class op het element (zodra er dus op een link wordt geklikt)
+  colorLink.classList.toggle('colorchange')
+})
+
+
 
 // Ga zelf verder met de overige elementen, aan de hand van de instructies
 // Maak bijvoorbeeld een scale animatie als je op de Frontend link klikt
