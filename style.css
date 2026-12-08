@@ -100,3 +100,20 @@ a[href="#design"] {
   }
 }
 
+/* Translate animation on the and link */
+.translate {  
+  animation-name: translate;
+  animation-duration: 1s;
+}
+
+@keyframes translate {
+  0% {
+    transform: translate(0, 0);
+
+  }
+  100% {
+    transform: translate(-20px, -50px);
+  }
+}
+
+
