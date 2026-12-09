@@ -176,3 +176,30 @@ a[href="#design"] {
 
   }
 }
+
+
+/* Flip animation on the Flow link */
+
+.flip {  
+  animation-name: flip;
+  animation-duration: 2s;
+}
+
+@keyframes flip {
+  0% {
+transform: scaleX(1);}
+  100% {
+transform: scalex(-1);}
+  }
+
+.flipback {  
+  animation-name: flipback;
+  animation-duration: 2s;
+}
+
+@keyframes flipback {
+  0% {
+transform: scaleX(-1);}
+  100% {
+transform: scaleX(1);}
+  }

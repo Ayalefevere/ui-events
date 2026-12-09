@@ -90,6 +90,28 @@ rotateLink.addEventListener('mouseout', function (){
 })
 
 
+// Flip animation on the Flow link 
+
+// Stap 1: selecteer het linkje
+const flipLink = document.querySelector('a[href="#flow"]')
+
+// Stap 2: voeg de (mousedown) event listener toe aan de link, met een callback functie
+flipLink.addEventListener('mousedown', function (){
+  // Stap 3: Met de class kun je de button laten draaien als je de button loslaat 
+  flipLink.classList.toggle('flip');
+})
+
+
+  // Flip-back animation on the Flow link 
+
+  // Stap 2: voeg de (mouseup) event listener toe aan de link, met een callback functie
+  flipLink.addEventListener('mouseup', function (){
+    // Stap 3: Met de class kun je de button laten draaien als je de button loslaat 
+    flipLink.classList.toggle('flipback');
+  })
+
+
+
 // Ga zelf verder met de overige elementen, aan de hand van de instructies
 // Maak bijvoorbeeld een scale animatie als je op de Frontend link klikt
 
