@@ -67,6 +67,17 @@ colorLink.addEventListener('focus', function (){
   colorLink.classList.toggle('colorchange')
 })
 
+// Text change animation on the Fix link 
+
+// Stap 1: selecteer het linkje
+const textchangeLink = document.querySelector('a[href="#fix"]')
+
+// Stap 2: voeg de (mouseover) event listener toe aan de link, met een callback functie
+textchangeLink.addEventListener('mouseover', function (){
+  // Stap 3: Met textcontent kun je de tekst veranderen zodra je met de muis over de button gaat 
+  textchangeLink.textContent = "Fix the Flow";
+})
+
 
 
 // Ga zelf verder met de overige elementen, aan de hand van de instructies
