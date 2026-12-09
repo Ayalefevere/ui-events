@@ -78,6 +78,16 @@ textchangeLink.addEventListener('mouseover', function (){
   textchangeLink.textContent = "Fix the Flow";
 })
 
+// Rotate animation on the The link 
+
+// Stap 1: selecteer het linkje
+const rotateLink = document.querySelector('a[href="#the"]')
+
+// Stap 2: voeg de (mouseout) event listener toe aan de link, met een callback functie
+rotateLink.addEventListener('mouseout', function (){
+  // Stap 3: Met de class kun je de button laten draaien als je de button loslaat 
+  rotateLink.classList.toggle('rotate');
+})
 
 
 // Ga zelf verder met de overige elementen, aan de hand van de instructies
