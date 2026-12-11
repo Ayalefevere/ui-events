@@ -222,3 +222,21 @@ transform: scaleX(1);}
 }
 
 /*  Blow up link as ballon animation on the Interface link */
+
+.ballonblow {  
+  animation-name: ballonblow;
+  animation-duration: 5s;
+}
+
+@keyframes ballonblow {
+  0% {
+transform: scale(1);
+}
+
+  100% {
+transform: scale(2);
+}
+}
+
+
+

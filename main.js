@@ -126,6 +126,29 @@ document.addEventListener('keyup', function (event){
 })
 
 
+// 10.  Blow up link as ballon animation on the Interface link 
+
+// Stap 1: selecteer het linkje
+const ballonblow = document.querySelector('a[href="#interface"]')
+
+// Stap 2: voeg de (keydown) event listener toe aan de link, met een callback functie. 
+// Daarmee blaas je het op als een ballon als je een toets indrukt
+document.addEventListener('keydown', function () {
+
+  ballonblow.classList.add("ballonblow")
+});
+
+// Stap 3: voeg de (keyup) event listener toe aan de link, met een callback functie. 
+// Daarmee word die weer kleiner dus gaat de ballon leeg als je de toets loslaat
+    document.addEventListener('keyup', function () {
+      
+    ballonblow.classList.remove("ballonblow")
+});
+
+
+
+
+
 
 // Ga zelf verder met de overige elementen, aan de hand van de instructies
 // Maak bijvoorbeeld een scale animatie als je op de Frontend link klikt
