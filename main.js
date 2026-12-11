@@ -75,7 +75,7 @@ const textchangeLink = document.querySelector('a[href="#fix"]')
 // Stap 2: voeg de (mouseover) event listener toe aan de link, met een callback functie
 textchangeLink.addEventListener('mouseover', function (){
   // Stap 3: Met textcontent kun je de tekst veranderen zodra je met de muis over de button gaat 
-  textchangeLink.textContent = "Fix the Flow";
+  textchangeLink.textContent = "Hallo";
 })
 
 // 7. Rotate animation on the The link 
