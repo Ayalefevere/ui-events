@@ -111,15 +111,17 @@ flipLink.addEventListener('mousedown', function (){
   })
 
 
+// 9.  Color change with key animation on the User link 
 
 // Stap 1: selecteer het linkje
 const keycolorchangeLink = document.querySelector('a[href="#user"]')
 
-// Stap 2: voeg de (keyup) event listener toe aan de link, met een callback functie
+// Stap 2: voeg de (keyup) event listener toe aan de link, met een callback functie. 
+// Pak de class waarmee je de kleur verandert als je op een toets drukt
 document.addEventListener('keyup', function (event){
     keycolorchangeLink.classList.remove("keychange-a", "keychange-y")
 
-  // Stap 3: Met de class kun je de button van kleur veranderen doormiddel van een toets indrukken 
+  // Stap 3: Met de class kun je de button van kleur veranderen doormiddel van een specifieke toets indrukken 
     const letter = event.key.toLowerCase();
   
     keycolorchangeLink.classList.add("keychange-"+ letter);
