@@ -203,3 +203,22 @@ transform: scaleX(-1);}
   100% {
 transform: scaleX(1);}
   }
+
+/* Color change with key animation on the User link */
+
+.keychange-a {
+    color: red;
+    border: 1px solid red;
+}
+
+.keychange-y {
+    color: yellow;
+    border: 1px solid yellow;
+}
+
+.keychange-p {
+    color: pink;
+    border: 1px solid pink;
+}
+
+/*  Blow up link as ballon animation on the Interface link */
