@@ -20,7 +20,7 @@ function jumpHandler() {
 designLink.addEventListener('animationend', jumpHandler)
 
 
-// Scale animation on the Frontend link 
+// 1. Scale animation on the Frontend link 
 
 // Stap 1: selecteer het linkje
 const scaleLink = document.querySelector('a[href="#frontend"]')
@@ -32,7 +32,7 @@ scaleLink.addEventListener('click', function (){
 })
 
 
-// Translate animation on the &and link 
+// 3. Translate animation on the &and link 
 
 // Stap 1: selecteer het linkje
 const translateLink = document.querySelector('a[href="#and"]')
@@ -44,7 +44,7 @@ translateLink.addEventListener('click', function (){
 })
 
 
-// Shake animation on the Developement link 
+// 4. Shake animation on the Developement link 
 
 // Stap 1: selecteer het linkje
 const shakeLink = document.querySelector('a[href="#development"]')
@@ -56,7 +56,7 @@ shakeLink.addEventListener('dblclick', function (){
 })
 
 
-// Color change animation on the Sprint 5 link 
+// 5. Color change animation on the Sprint 5 link 
 
 // Stap 1: selecteer het linkje
 const colorLink = document.querySelector('a[href="#sprint-5"]')
@@ -67,7 +67,7 @@ colorLink.addEventListener('focus', function (){
   colorLink.classList.toggle('colorchange')
 })
 
-// Text change animation on the Fix link 
+// 6. Text change animation on the Fix link 
 
 // Stap 1: selecteer het linkje
 const textchangeLink = document.querySelector('a[href="#fix"]')
@@ -78,7 +78,7 @@ textchangeLink.addEventListener('mouseover', function (){
   textchangeLink.textContent = "Fix the Flow";
 })
 
-// Rotate animation on the The link 
+// 7. Rotate animation on the The link 
 
 // Stap 1: selecteer het linkje
 const rotateLink = document.querySelector('a[href="#the"]')
@@ -90,7 +90,7 @@ rotateLink.addEventListener('mouseout', function (){
 })
 
 
-// Flip animation on the Flow link 
+// 8. Flip animation on the Flow link 
 
 // Stap 1: selecteer het linkje
 const flipLink = document.querySelector('a[href="#flow"]')
