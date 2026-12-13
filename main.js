@@ -149,6 +149,27 @@ document.addEventListener('keydown', function () {
 
 
 
+// 11. Font size bigger or smaller with scrolling on the Events link 
+
+// Stap 1: selecteer het linkje 
+const wheel = document.querySelector('a[href="#events"]')
+
+// Dit is voor de standaard font-size
+let fontSize = 18
+
+// Stap 2: voeg de (wheel) event listener toe aan de link. DeltaY kijkt naar de scroll beweging. 
+wheel.addEventListener("wheel", (event) => {
+  if (event.deltaY < 0) {
+    fontSize += 2;
+  } else {
+    fontSize -= 2;
+  }
+
+// Stap 3: Zet de fontgrootte in pixels
+wheel.style.fontSize = `${fontSize}px`;
+});
+
+
 
 
 
