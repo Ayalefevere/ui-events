@@ -172,6 +172,21 @@ wheel.style.fontSize = `${fontSize}px`;
 });
 
 
+// 12. Gradient follow mouse animation on the Interaction link 
+
+// Stap 1: selecteer het linkje
+const gradientFollow = document.querySelector('a[href="#interaction"]');
+
+// Stap 2: voeg de (mousemove) event listener toe aan de link.
+if (gradientFollow) {
+  gradientFollow.addEventListener("mousemove", (event) => {
+
+// Stap 3: Met de css variable update je de --x en --y met de muispositie in de button 
+  gradientFollow.style.setProperty("--x", `${event.offsetX}px`);
+  gradientFollow.style.setProperty("--y", `${event.offsetY}px`);
+});
+}
+
 
 
 

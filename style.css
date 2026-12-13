@@ -238,5 +238,11 @@ transform: scale(2);
 }
 }
 
+/*  Gradient follow mouse animation on the Interaction link  */
 
+a[href="#interaction"] {
+  --x: 50%;
+  --y: 50%;
+  background: radial-gradient(circle at var(--x) var(--y), var(--highlight-primary), transparent 50%);
+}
 
