@@ -1,6 +1,8 @@
 /* De eerste interactie is al voor jullie uitgewerkt
    Als je op het 2e linkje klikt (Design), springt deze omhoog */
 
+// 2. Jump animation on the Design link 
+
 // Stap 1: selecteer het Design linkje, en sla deze op in een variabele
 let designLink = document.querySelector('a[href="#design"]')
 
